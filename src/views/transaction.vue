@@ -9,17 +9,17 @@ import { RouterLink, RouterView } from 'vue-router'
     <h1 class="m-0 text-3xl font-bold">Transaction</h1>
     <h2 class="my-2 font-thin">Newest first . swipe-free delete</h2>
     <div class="mt-2 flex flex-col gap-4">
-      <div class= "bg-white rounded-xl p-3">
+      <div class="bg-white rounded-xl p-3">
         <p>Nasi goreng</p>
         <p class="font-thin">Food . Today</p>
         <p>Rp 25.000</p>
       </div>
-      <div class= "bg-white rounded-xl p-3">
+      <div class="bg-white rounded-xl p-3">
         <p>Bus fare</p>
         <p class="font-thin">Transport . Today</p>
         <p>Rp 15.000</p>
       </div>
-      <div class= "bg-white rounded-xl p-3">
+      <div class="bg-white rounded-xl p-3">
         <p>Vitamins</p>
         <p class="font-thin">Health . Yesterday</p>
         <p>Rp 135.000</p>

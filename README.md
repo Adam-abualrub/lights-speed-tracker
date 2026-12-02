@@ -326,3 +326,8 @@ Assumptions:
 3. Add category `Transport` → log second expense.
 4. Budgets → edit limit → remaining recalculates.
 5. Transactions → delete one → totals correct. Reload → state persists.
+
+
+## Task for Adam
+- find good icons for the navbar items
+- implement the page navigation system in navbar, the example is in home page. when `Transaction` is clicked, it goes to transaction page. read https://router.vuejs.org/guide/ (routerlink)
