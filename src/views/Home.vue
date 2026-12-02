@@ -1,8 +1,11 @@
 <script setup>
+import { RouterLink, RouterView } from 'vue-router'
 </script>
 
 <template>
+  <RouterView/>
   <main class="flex flex-col gap-4 bg-gray-100 text-black max-w-[420px] mx-auto p-4 rounded-3xl">
+    <RouterLink to="/transaction">Transaction</RouterLink>
     <h1 class="m-0 text-3xl font-bold">Remaining</h1>
     <p class="m-0 text-[#8c8c8c]">This week · ends in 4 days</p>
 
